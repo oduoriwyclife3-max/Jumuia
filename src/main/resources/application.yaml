@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: Jumuia
+  datasource:
+    url: jdbc:postgresql://localhost:5432/jumuia_db
+    username: postgres
+    password: Mniowwb@2025
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  flyway:
+    enabled: false
+server:
+  port: 8081
